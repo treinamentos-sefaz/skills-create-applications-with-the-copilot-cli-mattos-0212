@@ -13,21 +13,21 @@
  */
 
 // Adição
-const add = (a, b) => a + b;
+const addition = (a, b) => a + b;
 
 // Subtração
-const subtract = (a, b) => a - b;
+const subtraction = (a, b) => a - b;
 
 // Multiplicação
-const multiply = (a, b) => a * b;
+const multiplication = (a, b) => a * b;
 
 // Divisão
-const divide = (a, b) => {
+const division = (a, b) => {
   if (b === 0) throw new Error('Divisão por zero não é permitida.');
   return a / b;
 };
 
-const operations = { add, subtract, multiply, divide };
+const operations = { add: addition, subtract: subtraction, multiply: multiplication, divide: division };
 
 function main(argv) {
   const [op, rawA, rawB] = argv;
@@ -62,4 +62,4 @@ if (require.main === module) {
   process.exitCode = main(process.argv.slice(2));
 }
 
-module.exports = { add, subtract, multiply, divide };
+module.exports = { addition, subtraction, multiplication, division };
